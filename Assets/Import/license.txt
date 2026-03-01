@@ -1,0 +1,11 @@
+Model Information:
+* title:	Single Ivy Vine
+* source:	https://sketchfab.com/3d-models/single-ivy-vine-2942c9fa9abb4e2d840dae8ce5a0fe5f
+* author:	august_and_the_sun (https://sketchfab.com/august_and_the_sun)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Single Ivy Vine" (https://sketchfab.com/3d-models/single-ivy-vine-2942c9fa9abb4e2d840dae8ce5a0fe5f) by august_and_the_sun (https://sketchfab.com/august_and_the_sun) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
