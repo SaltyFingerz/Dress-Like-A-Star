@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 578781c0f56e32c4bbf66ac8382c68d6
+guid: af2ab038a9901354d9594f9ac638047e
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
@@ -7,8 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Suit with tie
-    second: {fileID: 2100000, guid: f1f1656a6ffc40a4cb167289fc06a266, type: 2}
+      name: FABRIC 1_FRONT_1309
+    second: {fileID: 2100000, guid: 8cc76ce9062ed954aabb16462b42139a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
