@@ -10029,6 +10029,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   stars: {fileID: 898166663}
   light: {fileID: 51721298}
+  PrincessDressPreview: {fileID: 1094118134}
+  TuxedoPreview: {fileID: 1585783002}
+  RedDressPreview: {fileID: 831861766}
+  PrincessDressWorn: {fileID: 1557351030}
+  TuxedoWorn: {fileID: 1521315157}
+  RedDressWorn: {fileID: 1144641435}
 --- !u!1 &825524520
 GameObject:
   m_ObjectHideFlags: 0
@@ -10142,6 +10148,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &831861766 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: af2ab038a9901354d9594f9ac638047e, type: 3}
+  m_PrefabInstance: {fileID: 684680814}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -16982,6 +16993,11 @@ Transform:
   - {fileID: 437387787}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1094118134 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f025d51bd0b3084383b424779c8d1fc, type: 3}
+  m_PrefabInstance: {fileID: 692285767}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1103195202 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8400955822856789975, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -17142,6 +17158,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c944f673189264748a3c8f7433a6f6c2, type: 3}
   m_PrefabInstance: {fileID: 1127849495}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1144641435 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: af2ab038a9901354d9594f9ac638047e, type: 3}
+  m_PrefabInstance: {fileID: 566719040}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1147258629 stripped
 Transform:
@@ -19169,10 +19190,20 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &1521315157 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cdc0b3d87112efa4b800632149cd7e17, type: 3}
+  m_PrefabInstance: {fileID: 1886114399}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1523109306 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
   m_PrefabInstance: {fileID: 460499516}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1557351030 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f025d51bd0b3084383b424779c8d1fc, type: 3}
+  m_PrefabInstance: {fileID: 475832675}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1558415147 stripped
 Transform:
@@ -19256,6 +19287,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 27bff6d973ec7aa4a977548ea0eb4c5a, type: 3}
   m_PrefabInstance: {fileID: 1568447289}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1585783002 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3c66ab1214138be4c84db167857ea131, type: 3}
+  m_PrefabInstance: {fileID: 2035187322}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1586919672
 PrefabInstance:
@@ -20063,6 +20099,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   stars: {fileID: 424840910}
   light: {fileID: 1862280533}
+  PrincessDressPreview: {fileID: 0}
+  TuxedoPreview: {fileID: 0}
+  RedDressPreview: {fileID: 0}
+  PrincessDressWorn: {fileID: 0}
+  TuxedoWorn: {fileID: 0}
+  RedDressWorn: {fileID: 0}
 --- !u!95 &1732356521
 Animator:
   serializedVersion: 7
