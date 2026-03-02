@@ -471,6 +471,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1564860333797465651, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
   m_PrefabInstance: {fileID: 1403638036}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &150181876 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 621275211ea3db947a3a56ef789f2260, type: 3}
+  m_PrefabInstance: {fileID: 965240347}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &159332053 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -6874584590210671055, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -7420,6 +7425,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8ade6616a76394240b3b48891cd00d4e, type: 3}
+--- !u!1 &491169906 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b6461d3ee45337f40b6f63cc72c5f3d5, type: 3}
+  m_PrefabInstance: {fileID: 2074661028}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &496736779 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5048025441337412694, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -10035,6 +10045,12 @@ MonoBehaviour:
   PrincessDressWorn: {fileID: 1557351030}
   TuxedoWorn: {fileID: 1521315157}
   RedDressWorn: {fileID: 1144641435}
+  WitchHatPreview: {fileID: 0}
+  WitchHatWorn: {fileID: 0}
+  CrownPreview: {fileID: 0}
+  CrownWorn: {fileID: 0}
+  TopHatPreview: {fileID: 0}
+  TopHatWorn: {fileID: 0}
 --- !u!1 &825524520
 GameObject:
   m_ObjectHideFlags: 0
@@ -16998,6 +17014,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f025d51bd0b3084383b424779c8d1fc, type: 3}
   m_PrefabInstance: {fileID: 692285767}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1094356530 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 621275211ea3db947a3a56ef789f2260, type: 3}
+  m_PrefabInstance: {fileID: 363506642}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1103195202 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8400955822856789975, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -17844,6 +17865,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: -6897756558726502734, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
   m_PrefabInstance: {fileID: 1403638036}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1373017043 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b6461d3ee45337f40b6f63cc72c5f3d5, type: 3}
+  m_PrefabInstance: {fileID: 2146182669}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1390817048 stripped
 Transform:
@@ -19200,6 +19226,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
   m_PrefabInstance: {fileID: 460499516}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1537568007 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 910af900a8dcbcc4cb8069cbd7a2e0b5, type: 3}
+  m_PrefabInstance: {fileID: 903969219}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1557351030 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f025d51bd0b3084383b424779c8d1fc, type: 3}
@@ -20105,6 +20136,12 @@ MonoBehaviour:
   PrincessDressWorn: {fileID: 0}
   TuxedoWorn: {fileID: 0}
   RedDressWorn: {fileID: 0}
+  WitchHatPreview: {fileID: 1537568007}
+  WitchHatWorn: {fileID: 2099207646}
+  CrownPreview: {fileID: 1094356530}
+  CrownWorn: {fileID: 150181876}
+  TopHatPreview: {fileID: 1373017043}
+  TopHatWorn: {fileID: 491169906}
 --- !u!95 &1732356521
 Animator:
   serializedVersion: 7
@@ -22208,6 +22245,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
   m_PrefabInstance: {fileID: 1857524825}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2099207646 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 910af900a8dcbcc4cb8069cbd7a2e0b5, type: 3}
+  m_PrefabInstance: {fileID: 651851219}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2102974370
 GameObject:

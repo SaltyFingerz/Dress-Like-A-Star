@@ -13,6 +13,14 @@ public class ChestScript : MonoBehaviour
     public GameObject TuxedoWorn;
     public GameObject RedDressWorn;
 
+    public GameObject WitchHatPreview;
+    public GameObject WitchHatWorn;
+
+    public GameObject CrownPreview;
+    public GameObject CrownWorn;
+    public GameObject TopHatPreview;
+    public GameObject TopHatWorn;
+
     private void Start()
     {
         if (CompareTag("Clothes"))
@@ -65,4 +73,37 @@ public class ChestScript : MonoBehaviour
         PrincessDressWorn.SetActive(false);
         TuxedoWorn.SetActive(false);
     }
+
+    public void WitchHatSelected()
+    {
+        WitchHatPreview.SetActive(false);
+        CrownPreview.SetActive(true);
+        TopHatPreview.SetActive(true);
+
+        WitchHatWorn.SetActive(true);
+        CrownWorn.SetActive(false);
+        TopHatWorn.SetActive(false);
+    }
+
+    public void CrownSelected()
+    {
+        CrownPreview.SetActive(false);
+        WitchHatPreview.SetActive(true);
+        TopHatPreview.SetActive(true);
+
+        CrownWorn.SetActive(true);
+        WitchHatWorn.SetActive(false);
+        TopHatWorn.SetActive(false);
+    }
+
+    public void TopHatSelected()
+    {
+        TopHatPreview.SetActive(false);
+        WitchHatPreview.SetActive(true);
+        CrownPreview.SetActive(true);
+
+        TopHatWorn.SetActive(true);
+        WitchHatWorn.SetActive(false);
+        CrownWorn.SetActive(false);
+    }   
 }
