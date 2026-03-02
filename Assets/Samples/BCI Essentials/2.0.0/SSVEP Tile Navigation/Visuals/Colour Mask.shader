@@ -28,7 +28,7 @@ Shader "Unlit/Colour Mask"
         Cull Off
         Lighting Off
         ZWrite Off
-        Blend One OneMinusSrcAlpha
+        Blend SrcAlpha OneMinusSrcAlpha
 
         Pass
         {
@@ -45,7 +45,7 @@ Shader "Unlit/Colour Mask"
             {
                 v2f OUT;
 
-                UNITY_SETUP_INSTANCE_ID (IN);
+                UNITY_SETUP_INSTANCE_ID(IN);
                 UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(OUT);
 
                 OUT.vertex = UnityFlipSprite(IN.vertex, _Flip);
@@ -53,15 +53,15 @@ Shader "Unlit/Colour Mask"
                 OUT.texcoord = IN.texcoord;
 
                 #ifdef UNITY_COLORSPACE_GAMMA
-                fixed4 color = IN.color;
+                    fixed4 color = IN.color;
                 #else
-                fixed4 color = fixed4(GammaToLinearSpace(IN.color.rgb), IN.color.a);
+                    fixed4 color = fixed4(GammaToLinearSpace(IN.color.rgb), IN.color.a);
                 #endif
 
                 OUT.color = color * _Color * _RendererColor;
 
                 #ifdef PIXELSNAP_ON
-                OUT.vertex = UnityPixelSnap (OUT.vertex);
+                    OUT.vertex = UnityPixelSnap(OUT.vertex);
                 #endif
 
                 return OUT;
@@ -70,14 +70,24 @@ Shader "Unlit/Colour Mask"
             fixed _MaskEnabled;
             fixed4 _MaskColour;
 
-            fixed4 frag (v2f i) : SV_Target
+            fixed4 frag(v2f i) : SV_Target
             {
-                fixed a = step(0.5, i.color.a);
+                // Sample sprite texture
+                fixed4 tex = SampleSpriteTexture(i.texcoord) * i.color;
 
-                fixed4 mask = _MaskEnabled * _MaskColour * a;
-                fixed4 unmaskedColour = (1 - _MaskEnabled) * i.color;
+                // Preserve original alpha (silhouette)
+                fixed alpha = tex.a;
 
-                return mask + unmaskedColour;
+                // Masked color
+                fixed4 masked = tex * _MaskColour;
+
+                // Blend between original and masked based on _MaskEnabled
+                fixed4 result = lerp(tex, masked, _MaskEnabled);
+
+                // Keep original alpha
+                result.a = alpha;
+
+                return result;
             }
             ENDCG
         }

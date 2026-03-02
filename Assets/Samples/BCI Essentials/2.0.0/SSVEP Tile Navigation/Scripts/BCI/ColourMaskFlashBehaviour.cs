@@ -11,15 +11,33 @@ public class ColourMaskFlashBehaviour : ColourFlashBehaviour
 
     protected override void Awake()
     {
-        Color? inspectorTint = _renderer != null ? _renderer.material.color : null;
         base.Awake();
 
-        _material = _renderer.material = new(_colourMaskShader);
-        SetMaskEnabled(false);
-        if (inspectorTint.HasValue)
+        SpriteRenderer spriteRenderer = _renderer as SpriteRenderer;
+
+        if (spriteRenderer == null)
         {
-            _material.SetColor("_Color", inspectorTint.Value);
+            Debug.LogError("ColourMaskFlashBehaviour requires a SpriteRenderer.");
+            return;
         }
+
+        // Store original tint before replacing material
+        Color inspectorTint = spriteRenderer.color;
+
+        // Create runtime material instance
+        _material = new Material(_colourMaskShader);
+        spriteRenderer.material = _material;
+
+        // Assign sprite texture explicitly
+        if (spriteRenderer.sprite != null)
+        {
+            _material.SetTexture("_MainTex", spriteRenderer.sprite.texture);
+        }
+
+        // Restore tint
+        _material.SetColor("_Color", inspectorTint);
+
+        SetMaskEnabled(false);
     }
 
     private void OnDisable() => SetMaskEnabled(false);
