@@ -4,7 +4,13 @@ public class ChestScript : MonoBehaviour
 {
     public ParticleSystem stars;
     public GameObject light;
- 
+    private void Start()
+    {
+        if(CompareTag("Clothes"))
+        { GetComponent<Animator>().SetBool("Clothes", true); }
+    
+    }
+
 
     public void OpenChest()
     {
