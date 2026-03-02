@@ -36,6 +36,9 @@ public class ChestScript : MonoBehaviour
     public void PrincessDressSelected()
     {
         PrincessDressPreview.SetActive(false);
+        RedDressPreview.SetActive(true);
+        TuxedoPreview.SetActive(true);
+
         PrincessDressWorn.SetActive(true);
         TuxedoWorn.SetActive(false);
         RedDressWorn.SetActive(false);
@@ -43,7 +46,10 @@ public class ChestScript : MonoBehaviour
 
     public void TuxedoSelected()
     {
-        TuxedoPreview.GetComponent<SkinnedMeshRenderer>().enabled = false;
+        TuxedoPreview.SetActive(false);
+        PrincessDressPreview.SetActive(true);
+        RedDressPreview.SetActive(true);
+
         TuxedoWorn.SetActive(true);
         PrincessDressWorn.SetActive(false);
         RedDressWorn.SetActive(false);
@@ -51,7 +57,10 @@ public class ChestScript : MonoBehaviour
 
     public void RedDressSelected()
     {
-        RedDressPreview.GetComponent<SkinnedMeshRenderer>().enabled = false;
+        RedDressPreview.SetActive(false);
+        PrincessDressPreview.SetActive(true);
+        TuxedoPreview.SetActive(true);
+
         RedDressWorn.SetActive(true);
         PrincessDressWorn.SetActive(false);
         TuxedoWorn.SetActive(false);
