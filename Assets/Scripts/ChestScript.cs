@@ -90,6 +90,8 @@ public class ChestScript : MonoBehaviour
         PrincessDressWorn.SetActive(true);
         TuxedoWorn.SetActive(false);
         RedDressWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }
 
     public void TuxedoSelected()
@@ -101,6 +103,8 @@ public class ChestScript : MonoBehaviour
         TuxedoWorn.SetActive(true);
         PrincessDressWorn.SetActive(false);
         RedDressWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }
 
     public void RedDressSelected()
@@ -112,6 +116,8 @@ public class ChestScript : MonoBehaviour
         RedDressWorn.SetActive(true);
         PrincessDressWorn.SetActive(false);
         TuxedoWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }
 
     public void WitchHatSelected()
@@ -123,6 +129,8 @@ public class ChestScript : MonoBehaviour
         WitchHatWorn.SetActive(true);
         CrownWorn.SetActive(false);
         TopHatWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }
 
     public void CrownSelected()
@@ -134,6 +142,8 @@ public class ChestScript : MonoBehaviour
         CrownWorn.SetActive(true);
         WitchHatWorn.SetActive(false);
         TopHatWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }
 
     public void TopHatSelected()
@@ -145,5 +155,13 @@ public class ChestScript : MonoBehaviour
         TopHatWorn.SetActive(true);
         WitchHatWorn.SetActive(false);
         CrownWorn.SetActive(false);
+
+        audioSource.PlayOneShot(popSFX);
     }   
+
+    public IEnumerator SelectionSFX() //called at start of selection animations 
+    {     
+        audioSource.PlayOneShot(whoosh1);
+        yield return null;
+    }
 }
