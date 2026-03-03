@@ -78,9 +78,12 @@ public class GameManagerScript : MonoBehaviour
         switch (gameState)
         {
             case GameState.categorySelection:
-                clothesAnimator.SetTrigger("Open");
-                isClothes = true;
-                isHats = false;
+                if (!isHats) //prevent opening both chests at the same time, if hats chest is already open
+                {
+                    clothesAnimator.SetTrigger("Open");
+                    isClothes = true;
+                    isHats = false;
+                }
                 break;
 
             case GameState.itemSelection:
@@ -106,9 +109,13 @@ public class GameManagerScript : MonoBehaviour
         switch (gameState)
         {
             case GameState.categorySelection:
-                hatsAnimator.SetTrigger("Open");
-                isHats = true;
-                isClothes = false;
+                if (!isClothes) //prevent opening both chests at the same time, if clothes chest is already open
+                {
+                    hatsAnimator.SetTrigger("Open");
+                    isHats = true;
+                    isClothes = false;
+             
+                }
                 break;
             case GameState.itemSelection:
                 if (isClothes)

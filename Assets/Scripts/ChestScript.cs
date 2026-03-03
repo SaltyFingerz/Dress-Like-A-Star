@@ -44,7 +44,7 @@ public class ChestScript : MonoBehaviour
 
     public void CloseChest() //animation event at end of chest closing animation
     {
-
+        GetComponent<Animator>().ResetTrigger("Open");
         light.SetActive(false);
         gameManager.SetGameState(0); //set stimulus presenters to category selection 
     }
