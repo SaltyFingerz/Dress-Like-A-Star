@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class ChestScript : MonoBehaviour
@@ -23,10 +24,20 @@ public class ChestScript : MonoBehaviour
     public GameObject TopHatPreview;
     public GameObject TopHatWorn;
 
+    private AudioSource audioSource;
+    public AudioClip whoosh1;
+    public AudioClip whoosh2;
+    public AudioClip chimes;
+    public AudioClip chestOpenSFX;
+    public AudioClip chestCloseSFX;
+    public AudioClip popSFX;
+
     private void Start()
     {
         if (CompareTag("Clothes"))
         { GetComponent<Animator>().SetBool("Clothes", true); }
+
+        audioSource = GetComponent<AudioSource>();
 
     }
 
@@ -35,6 +46,17 @@ public class ChestScript : MonoBehaviour
     {
         stars.Play();
         light.SetActive(true);
+       StartCoroutine(OpenChestSFX());
+
+    }
+
+    IEnumerator OpenChestSFX()
+    {
+        audioSource.PlayOneShot(chestOpenSFX);
+        yield return new WaitForSeconds(0.2f);
+        audioSource.PlayOneShot(chimes);
+        yield return new WaitForSeconds(0.3f);
+        audioSource.PlayOneShot(whoosh2);
     }
 
     public void ChestOpened() //animation event at end of chest opening animation
