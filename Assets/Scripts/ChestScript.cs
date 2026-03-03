@@ -3,8 +3,10 @@ using UnityEngine;
 public class ChestScript : MonoBehaviour
 {
     public ParticleSystem stars;
+    public GameManagerScript gameManager;
     public GameObject light;
 
+    //only need to assign the below game objects that are in the respective chest.
     public GameObject PrincessDressPreview;
     public GameObject TuxedoPreview;
     public GameObject RedDressPreview;
@@ -29,16 +31,22 @@ public class ChestScript : MonoBehaviour
     }
 
 
-    public void OpenChest()
+    public void OpenChest() //ainmation event at start of chest opening animation
     {
         stars.Play();
         light.SetActive(true);
     }
 
-    public void CloseChest()
+    public void ChestOpened() //animation event at end of chest opening animation
+    {
+        gameManager.SetGameState(1); //set stimulus presenters to item selection 
+    }
+
+    public void CloseChest() //animation event at end of chest closing animation
     {
 
         light.SetActive(false);
+        gameManager.SetGameState(0); //set stimulus presenters to category selection 
     }
 
     public void PrincessDressSelected()

@@ -996,9 +996,9 @@ MonoBehaviour:
   OnSelected:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MovementHandler, Assembly-CSharp
-        m_MethodName: MoveNorthEast
+      - m_Target: {fileID: 394146054}
+        m_TargetAssemblyTypeName: GameManagerScript, Assembly-CSharp
+        m_MethodName: Option2Selection
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1705,6 +1705,62 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 621275211ea3db947a3a56ef789f2260, type: 3}
   m_PrefabInstance: {fileID: 363506642}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &394146053
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 394146055}
+  - component: {fileID: 394146054}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &394146054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 394146053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85e64d58d18023942b3889f2a0d42c32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  gameState: 0
+  Option1: {fileID: 1531327442}
+  Option2: {fileID: 274897372}
+  Option3: {fileID: 1249652609}
+  clothesChestPP: {fileID: 1914787243}
+  hatsChestPP: {fileID: 1807967325}
+  item1PP: {fileID: 1087269321}
+  item2PP: {fileID: 539003189}
+  item3PP: {fileID: 897949658}
+  clothesChest: {fileID: 919132148904678176}
+  hatsChest: {fileID: 919132148519520178}
+  bciController: {fileID: 1620406089}
+--- !u!4 &394146055
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 394146053}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.50403, y: -0.47, z: 3.67336}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &403666937
 GameObject:
   m_ObjectHideFlags: 0
@@ -10225,6 +10281,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   stars: {fileID: 898166663}
+  gameManager: {fileID: 394146054}
   light: {fileID: 51721298}
   PrincessDressPreview: {fileID: 1094118134}
   TuxedoPreview: {fileID: 1585783002}
@@ -17792,9 +17849,9 @@ MonoBehaviour:
   OnSelected:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MovementHandler, Assembly-CSharp
-        m_MethodName: MoveSouthEast
+      - m_Target: {fileID: 394146054}
+        m_TargetAssemblyTypeName: GameManagerScript, Assembly-CSharp
+        m_MethodName: Option3Selection
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -19855,9 +19912,9 @@ MonoBehaviour:
   OnSelected:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: MovementHandler, Assembly-CSharp
-        m_MethodName: MoveNorthWest
+      - m_Target: {fileID: 394146054}
+        m_TargetAssemblyTypeName: GameManagerScript, Assembly-CSharp
+        m_MethodName: Option1Selection
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -20892,6 +20949,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   stars: {fileID: 424840910}
+  gameManager: {fileID: 394146054}
   light: {fileID: 1862280533}
   PrincessDressPreview: {fileID: 0}
   TuxedoPreview: {fileID: 0}
@@ -26966,3 +27024,4 @@ SceneRoots:
   - {fileID: 543450652187401480}
   - {fileID: 1620406090}
   - {fileID: 1966851007}
+  - {fileID: 394146055}
