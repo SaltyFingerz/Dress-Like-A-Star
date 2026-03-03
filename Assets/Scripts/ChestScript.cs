@@ -55,13 +55,23 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(chestOpenSFX);
         yield return new WaitForSeconds(0.2f);
         audioSource.PlayOneShot(chimes);
-        yield return new WaitForSeconds(0.3f);
+        yield return new WaitForSeconds(0.1f);
+        audioSource.PlayOneShot(whoosh2);
+        yield return new WaitForSeconds(0.1f);
         audioSource.PlayOneShot(whoosh2);
     }
 
     public void ChestOpened() //animation event at end of chest opening animation
     {
         gameManager.SetGameState(1); //set stimulus presenters to item selection 
+    }
+
+    public IEnumerator CloseChestSFX() //animation event at start of chest closing animation
+    {
+        audioSource.PlayOneShot(whoosh2);
+        yield return new WaitForSeconds(0.4f);
+        audioSource.PlayOneShot(chestCloseSFX);
+       
     }
 
     public void CloseChest() //animation event at end of chest closing animation
