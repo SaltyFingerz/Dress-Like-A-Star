@@ -29,7 +29,7 @@ public class GameManagerScript : MonoBehaviour
 
     private bool wasTrainingRunning;
     private bool wasTrialRunning;
-    private float timeRemaining = 2f; // 2 minutes in seconds
+    private float timeRemaining = 120f; // 2 minutes in seconds
     private bool timerIsRunning = false;
     private bool timerHasStarted = false;
 
