@@ -19,23 +19,11 @@ public class MySSVEPTrialBehaviour : SSVEPTrialBehaviour
         {
             while (true)
             {
-                // Ensure everything starts clean
-                CleanUp();  // hide all previous flickers
-
-                // Prepare next trial
-                SetUp();    // shows all stimuli for this trial
-
-                // small pre-stimulus settling
-                yield return new WaitForSeconds(0.5f);
-
-                // run one epoch
                 yield return RunTrialSegment(segmentDuration);
 
-                // hide all stimuli
-                CleanUp();
-
-                // pause before next trial
-                yield return new WaitForSeconds(InterTrialDelay);
+                CleanUp(); // stop flicker
+                yield return new WaitForSeconds(InterTrialDelay); //give the user a break between trials
+                SetUp();   // restart flicker
             }
         }
     }
