@@ -23458,7 +23458,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b9784634be1f8046b226700a1c3b8b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MySSVEPTrialBehaviour
-  TrainingEpochCount: 3
+  TrainingEpochCount: 6
   EpochLength: 2
   InterEpochInterval: 0
   TargetFrameRate: 30
@@ -26216,7 +26216,7 @@ MonoBehaviour:
     - BoundKey: 257
       Index: 3
   _target: {fileID: 0}
-  _trialBehaviour: {fileID: 0}
+  _trialBehaviour: {fileID: 1620406091}
 --- !u!114 &2134805279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26230,8 +26230,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThresholdStimulusPresenterCollectionSelector
   _target: {fileID: 2134805276}
-  confidenceThreshold: 0.7
-  confirmationsRequired: 2
+  confidenceThreshold: 0.537
+  confirmationsRequired: 1
 --- !u!1001 &2146182669
 PrefabInstance:
   m_ObjectHideFlags: 0
