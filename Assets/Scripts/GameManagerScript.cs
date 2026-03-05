@@ -149,6 +149,7 @@ public class GameManagerScript : MonoBehaviour
         PlayerPrefs.SetString("SelectedHat", Hat);
         eyesAnim.SetTrigger("Close");
         bciController.InterruptTrial();
+        SceneManager.LoadScene("Runway");
     }
 
     public void SetGameState(int newState)
