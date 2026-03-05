@@ -5,9 +5,14 @@ public class RunwayManagerScript : MonoBehaviour
     [SerializeField] private TextMeshProUGUI score1;
     [SerializeField] private TextMeshProUGUI score2;
     [SerializeField] private TextMeshProUGUI score3;
+
+    private AudioSource audioSource;
+    public AudioClip drumRoll;
+    public AudioClip applause;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        audioSource = GetComponent<AudioSource>();
         //decide the score based on the clothes combo. Judge number 2 always gives 10.
 
         score2.text = "10";
@@ -46,5 +51,14 @@ public class RunwayManagerScript : MonoBehaviour
 
     }
 
-   
+    public void PlayDrumRoll() 
+    {
+        audioSource.PlayOneShot(drumRoll);
+    }
+    public void PlayApplause()
+    {
+               audioSource.PlayOneShot(applause);
+    }
+
+
 }
