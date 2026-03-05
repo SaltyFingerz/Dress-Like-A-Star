@@ -19,6 +19,10 @@ public class GameManagerScript : MonoBehaviour
     [SerializeField] private GameObject hatsChest;
     [SerializeField] private TMP_Text clockText;
     [SerializeField] private Animator eyesAnim;
+    [SerializeField] private CountdownScript countdownScript;
+
+    private string Clothes = "base";
+    private string Hat = "base";
     bool isClothes = false;
     bool isHats = false;
 
@@ -32,6 +36,9 @@ public class GameManagerScript : MonoBehaviour
     private float timeRemaining = 120f; // 2 minutes in seconds
     private bool timerIsRunning = false;
     private bool timerHasStarted = false;
+    
+    // For tracking countdown sounds
+    private int lastSecondPlayed = -1;
 
     private void Awake()
     {
@@ -79,6 +86,7 @@ public class GameManagerScript : MonoBehaviour
             {
                 timeRemaining -= Time.deltaTime;
                 UpdateClockDisplay();
+                PlayCountdownSounds();
             }
             else
             {
@@ -87,6 +95,41 @@ public class GameManagerScript : MonoBehaviour
                 UpdateClockDisplay();
                 TimeUp();
             }
+        }
+    }
+
+    private void PlayCountdownSounds()
+    {
+        if (countdownScript == null)
+            return;
+
+        int currentSecond = Mathf.FloorToInt(timeRemaining);
+        
+        // Play sounds only in the last 5 seconds
+        if (currentSecond <= 5 && currentSecond > 0)
+        {
+            // Only play sound when we cross into a new second
+            if (currentSecond != lastSecondPlayed)
+            {
+                lastSecondPlayed = currentSecond;
+                
+                // Alternate between tick and tock
+                // Odd seconds (5, 3, 1) = tick
+                // Even seconds (4, 2) = tock
+                if (currentSecond % 2 == 1)
+                {
+                    countdownScript.PlayTick();
+                }
+                else
+                {
+                    countdownScript.PlayTock();
+                }
+            }
+        }
+        else if (currentSecond > 5)
+        {
+            // Reset the tracker when we're above 5 seconds
+            lastSecondPlayed = -1;
         }
     }
 
@@ -102,6 +145,8 @@ public class GameManagerScript : MonoBehaviour
 
     private void TimeUp()
     {
+        PlayerPrefs.SetString("SelectedClothes", Clothes);
+        PlayerPrefs.SetString("SelectedHat", Hat);
         eyesAnim.SetTrigger("Close");
         bciController.InterruptTrial();
     }
@@ -111,6 +156,7 @@ public class GameManagerScript : MonoBehaviour
         gameState = (GameState)newState;
         UpdateGameState();
     }
+    
     private void UpdateGameState()
     {
         switch (gameState)
@@ -147,12 +193,14 @@ public class GameManagerScript : MonoBehaviour
             case GameState.itemSelection:
                 if (isClothes)
                 {
-                    clothesAnimator.SetTrigger("PrincessDress");
+                    clothesAnimator.SetTrigger("PrincessDress"); 
+                    Clothes = "PrincessDress";
                     isClothes = false;
                 }
                 else if (isHats)
                 {
                     hatsAnimator.SetTrigger("TopHat");
+                    Hat = "TopHat";
                     isHats = false;
                 }
                 break;
@@ -179,11 +227,13 @@ public class GameManagerScript : MonoBehaviour
                 if (isClothes)
                 {
                     clothesAnimator.SetTrigger("RedDress");
+                    Clothes = "RedDress";
                     isClothes = false;
                 }
                 else if (isHats)
                 {
                     hatsAnimator.SetTrigger("Crown");
+                    Hat = "Crown";
                     isHats = false;
                 }
                 break;
@@ -202,11 +252,13 @@ public class GameManagerScript : MonoBehaviour
                 if (isClothes)
                 {
                     clothesAnimator.SetTrigger("Tuxedo");
+                    Clothes = "Tuxedo";
                     isClothes = false;
                 }
                 else if (isHats)
                 {
                     hatsAnimator.SetTrigger("WitchHat");
+                    Hat = "WitchHat";
                     isHats = false;
                 }
                 break;
