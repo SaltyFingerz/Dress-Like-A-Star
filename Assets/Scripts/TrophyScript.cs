@@ -11,7 +11,7 @@ public class TrophyScript : MonoBehaviour
 
  public void End()
     {
-      runwayManagerScript.ReturnToTreehouse();
+      StartCoroutine(runwayManagerScript.ReturnToTreehouse());
     }
 
 

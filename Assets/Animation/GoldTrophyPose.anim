@@ -45,9 +45,9 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.8666667
-        value: {x: -0.454, y: 0.451, z: 6.756}
-        inSlope: {x: 0, y: 0, z: 0}
-        outSlope: {x: 0, y: 0, z: 0}
+        value: {x: -0.67, y: 0.451, z: 6.9}
+        inSlope: {x: 0, y: 0, z: -0.50087017}
+        outSlope: {x: 0, y: 0, z: -0.50087017}
         tangentMode: 0
         weightedMode: 0
         inWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
@@ -155,7 +155,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.8666667
-        value: -0.454
+        value: -0.67
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -233,9 +233,9 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.8666667
-        value: 6.756
-        inSlope: 0
-        outSlope: 0
+        value: 6.9
+        inSlope: -0.50087017
+        outSlope: -0.50087017
         tangentMode: 136
         weightedMode: 0
         inWeight: 0.33333334
@@ -424,7 +424,7 @@ AnimationClip:
   m_HasMotionFloatCurves: 0
   m_Events:
   - time: 0.93333334
-    functionName: 
+    functionName: Snap
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0
