@@ -2,11 +2,16 @@ using UnityEngine;
 
 public class TrophyScript : MonoBehaviour
 {
-   public RunwayManagerScript runwayManagerScript;
-
-    public void Applause()
+    public CapturePhoto capturePhoto;
+    public RunwayManagerScript runwayManagerScript;
+    public void Snap()
     {
-        runwayManagerScript.PlayApplause();
+       capturePhoto.TakePhoto();
+    }
+
+ public void End()
+    {
+      runwayManagerScript.ReturnToTreehouse();
     }
 
 

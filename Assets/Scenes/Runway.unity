@@ -17967,6 +17967,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1144204734}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1144204737}
   m_SourcePrefab: {fileID: 100100000, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
 --- !u!1 &1144204732 stripped
 GameObject:
@@ -18000,6 +18003,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1144204737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1144204732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92cb6ee2a316e674fb6cf29449b486f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrophyScript
+  capturePhoto: {fileID: 1889580429}
+  runwayManagerScript: {fileID: 392692165}
 --- !u!1001 &1145699854
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25586,6 +25603,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1554726550}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1554726551}
   m_SourcePrefab: {fileID: 100100000, guid: 47cdc9d0f75fe4142be8a07080357e75, type: 3}
 --- !u!1 &1554726548 stripped
 GameObject:
@@ -25619,6 +25639,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1554726551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1554726548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92cb6ee2a316e674fb6cf29449b486f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrophyScript
+  capturePhoto: {fileID: 1889580429}
+  runwayManagerScript: {fileID: 392692165}
 --- !u!1001 &1572228490
 PrefabInstance:
   m_ObjectHideFlags: 0

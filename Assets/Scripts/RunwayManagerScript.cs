@@ -132,7 +132,7 @@ public class RunwayManagerScript : MonoBehaviour
             yield return new WaitForSeconds(0.76f);
             PlayApplause();
             yield return new WaitForSeconds(2f);
-            SceneManager.LoadScene("Treehouse");
+         
 
         }
         else
@@ -145,8 +145,17 @@ public class RunwayManagerScript : MonoBehaviour
             yield return new WaitForSeconds(0.76f);
             PlayApplause();
             yield return new WaitForSeconds(2f);
-            SceneManager.LoadScene("Treehouse");
+           
         }
+
+
+    }
+
+    public IEnumerator ReturnToTreehouse()
+    {
+        eyeLids.SetTrigger("Close");
+        yield return new WaitForSeconds(1.5f);
+        SceneManager.LoadScene("Treehouse");
     }
 
 }
