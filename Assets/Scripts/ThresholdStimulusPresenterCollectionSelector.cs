@@ -19,6 +19,7 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
 
     private int lastIndex = -1;
     private int confirmationCount = 0;
+    private bool hasSelectedThisTrial = false;
 
     private void Reset()
     {
@@ -28,6 +29,13 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
 
     public override void OnPrediction(Prediction prediction)
     {
+        // Ignore all predictions if we've already made a selection this trial
+        if (hasSelectedThisTrial)
+        {
+            Debug.Log("Selection already made this trial, ignoring prediction");
+            return;
+        }
+
         int index = prediction.Index;
         float confidence = prediction.Probabilities[index];
 
@@ -50,15 +58,20 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
             if (confirmationCount >= confirmationsRequired)
             {
                 Debug.Log($"CONFIRMED selection {index} ({confidence})");
-                _target.LatestSubset[index].Select();
+
+                // Mark that selection has been made - prevents further selections
+                hasSelectedThisTrial = true;
+
+                // Reset counters
+                confirmationCount = 0;
+                lastIndex = -1;
 
                 // Notify trial behaviour that selection was made
                 if (_trialBehaviour != null)
                     _trialBehaviour.OnSelectionMade();
 
-                // reset after selection
-                confirmationCount = 0;
-                lastIndex = -1;
+                // Perform the selection
+                _target.LatestSubset[index].Select();
             }
         }
         else
@@ -66,5 +79,13 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
             confirmationCount = 0;
             lastIndex = -1;
         }
+    }
+
+    public void ResetForNewTrial()
+    {
+        hasSelectedThisTrial = false;
+        confirmationCount = 0;
+        lastIndex = -1;
+        Debug.Log("Selector reset for new trial");
     }
 }
