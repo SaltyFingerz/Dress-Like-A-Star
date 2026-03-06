@@ -9,6 +9,9 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
     [SerializeField]
     private StimulusPresenterCollection _target;
 
+    [SerializeField]
+    private MySSVEPTrialBehaviour _trialBehaviour;
+
     [Range(0f, 1f)]
     public float confidenceThreshold = 0.65f;
 
@@ -28,6 +31,8 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
         int index = prediction.Index;
         float confidence = prediction.Probabilities[index];
 
+        Debug.Log($"Prediction index: {index}, confidence: {confidence:F2}, threshold: {confidenceThreshold}");
+
         if (confidence >= confidenceThreshold)
         {
             if (index == lastIndex)
@@ -40,10 +45,16 @@ public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
                 confirmationCount = 1;
             }
 
+            Debug.Log($"Index {index} confirmation count: {confirmationCount}/{confirmationsRequired}");
+
             if (confirmationCount >= confirmationsRequired)
             {
                 Debug.Log($"CONFIRMED selection {index} ({confidence})");
                 _target.LatestSubset[index].Select();
+
+                // Notify trial behaviour that selection was made
+                if (_trialBehaviour != null)
+                    _trialBehaviour.OnSelectionMade();
 
                 // reset after selection
                 confirmationCount = 0;

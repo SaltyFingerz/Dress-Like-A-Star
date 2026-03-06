@@ -1558,7 +1558,7 @@ MonoBehaviour:
   goldTrophy: {fileID: 1022589162}
   silverTrophy: {fileID: 1590133829}
   bciController: {fileID: 1620406089}
-  timeRemaining: 20
+  timeRemaining: 120
 --- !u!4 &394146055
 Transform:
   m_ObjectHideFlags: 0
@@ -23621,7 +23621,7 @@ MonoBehaviour:
   - {fileID: 1531327446}
   - {fileID: 274897376}
   - {fileID: 1249652613}
-  InterTrialDelay: 4
+  InterTrialDelay: 5
 --- !u!4 &1620899683 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2563496969622287784, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -26385,8 +26385,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ThresholdStimulusPresenterCollectionSelector
   _target: {fileID: 2134805276}
+  _trialBehaviour: {fileID: 1620406091}
   confidenceThreshold: 0.537
-  confirmationsRequired: 1
+  confirmationsRequired: 2
 --- !u!1001 &2146182669
 PrefabInstance:
   m_ObjectHideFlags: 0

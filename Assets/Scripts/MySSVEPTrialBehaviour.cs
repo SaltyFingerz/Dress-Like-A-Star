@@ -4,7 +4,8 @@ using BCIEssentials.Behaviours.Trials;
 
 public class MySSVEPTrialBehaviour : SSVEPTrialBehaviour
 {
-    public float InterTrialDelay = 3f;
+    public float InterTrialDelay = 5f;
+    private bool selectionMade = false;
 
     protected override IEnumerator Run()
     {
@@ -19,12 +20,21 @@ public class MySSVEPTrialBehaviour : SSVEPTrialBehaviour
         {
             while (true)
             {
+                selectionMade = false;
                 yield return RunTrialSegment(segmentDuration);
 
-                CleanUp(); // stop flicker
-                yield return new WaitForSeconds(InterTrialDelay); //give the user a break between trials
-                SetUp();   // restart flicker
+                if (selectionMade)
+                {
+                    CleanUp(); // stop flicker
+                    yield return new WaitForSeconds(InterTrialDelay); //give the user a break between trials
+                    SetUp();   // restart flicker
+                }
             }
         }
+    }
+
+    public void OnSelectionMade()
+    {
+        selectionMade = true;
     }
 }
