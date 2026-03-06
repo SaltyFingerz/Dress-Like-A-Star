@@ -893,7 +893,7 @@ Transform:
   m_GameObject: {fileID: 181205547}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 1.51, y: 0.7, z: -7.72}
+  m_LocalPosition: {x: 1.17, y: 0.55, z: -8.35}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1618,7 +1618,7 @@ ParticleSystem:
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
     m_Rotation: {x: 0, y: 0, z: 0}
-    m_Scale: {x: 24.8, y: 1.1, z: 1}
+    m_Scale: {x: 22, y: 0.41, z: 1}
     placementMode: 0
     m_MeshMaterialIndex: 0
     m_MeshNormalOffset: 0
@@ -7423,6 +7423,13 @@ MonoBehaviour:
   silverPS: {fileID: 945673968}
   goldLight: {fileID: 2117760156}
   silverLight: {fileID: 1510328746}
+  eyeLids: {fileID: 2145961423}
+  PrincessDress: {fileID: 641507437}
+  RedDress: {fileID: 1086608401}
+  Tuxedo: {fileID: 1607062347}
+  TopHat: {fileID: 657509640}
+  Crown: {fileID: 609415378}
+  WitchHat: {fileID: 939948250}
   drumRoll: {fileID: 8300000, guid: ab7da0a11c17ecd4b9f1c0479938a90c, type: 3}
   applause: {fileID: 8300000, guid: b674f6dce2f33a042acd43baebcd5059, type: 3}
   chimes: {fileID: 8300000, guid: 93312e4823b1a384dac61380889418d9, type: 3}
@@ -8884,7 +8891,7 @@ Transform:
   m_GameObject: {fileID: 566615986}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.37, y: 1.3, z: 1.74}
+  m_LocalPosition: {x: -5.37, y: 0.91, z: 1.74}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -9336,6 +9343,11 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &609415378 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 621275211ea3db947a3a56ef789f2260, type: 3}
+  m_PrefabInstance: {fileID: 394299626}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &612434333
 GameObject:
   m_ObjectHideFlags: 0
@@ -9452,6 +9464,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 36642b104413ee9429533927aea1df2c, type: 3}
   m_PrefabInstance: {fileID: 833733959}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &641507437 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f025d51bd0b3084383b424779c8d1fc, type: 3}
+  m_PrefabInstance: {fileID: 2072427293}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &645569150 stripped
 Transform:
@@ -9589,6 +9606,11 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!1 &657509640 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: b6461d3ee45337f40b6f63cc72c5f3d5, type: 3}
+  m_PrefabInstance: {fileID: 1494255444}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &685952648 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: fea92488620b8fb4ba829d8329414bbc, type: 3}
@@ -9708,7 +9730,7 @@ Transform:
   m_GameObject: {fileID: 698845079}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 5.37, y: 1.3, z: -16.6}
+  m_LocalPosition: {x: 5.37, y: 0.91, z: -16.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11366,6 +11388,11 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &939948250 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 910af900a8dcbcc4cb8069cbd7a2e0b5, type: 3}
+  m_PrefabInstance: {fileID: 740846848}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &945673966
 GameObject:
   m_ObjectHideFlags: 0
@@ -17479,6 +17506,11 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1059074539}
   m_Mesh: {fileID: -4528892068828970391, guid: 1a91b1505b0a70247ab550e36b940c27, type: 3}
+--- !u!1 &1086608401 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: af2ab038a9901354d9594f9ac638047e, type: 3}
+  m_PrefabInstance: {fileID: 246377546}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1090110757 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8785411372252714940, guid: 8afadfef0ad802a41bd9c77df4217e33, type: 3}
@@ -25688,7 +25720,7 @@ Transform:
   m_GameObject: {fileID: 1575616113}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 1.48, y: 0.70000005, z: -10.620001}
+  m_LocalPosition: {x: 1.48, y: 0.7, z: -8.79}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -26413,7 +26445,7 @@ ParticleSystem:
     donutRadius: 0.2
     m_Position: {x: 0, y: 0, z: 0}
     m_Rotation: {x: 0, y: 0, z: 0}
-    m_Scale: {x: 24.8, y: 1.1, z: 1}
+    m_Scale: {x: 22.8, y: 0.42, z: 1}
     placementMode: 0
     m_MeshMaterialIndex: 0
     m_MeshNormalOffset: 0
@@ -30662,6 +30694,11 @@ Transform:
   - {fileID: 824767744}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1607062347 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: cdc0b3d87112efa4b800632149cd7e17, type: 3}
+  m_PrefabInstance: {fileID: 1260644476}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1648643143
 GameObject:
   m_ObjectHideFlags: 0
@@ -32261,7 +32298,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.605
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -33221,7 +33258,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 274835e4e2feae04b87f0d000555f8a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Oculus.VR::OVRBody
-  _providedSkeletonType: 0
+  _providedSkeletonType: 1
 --- !u!1 &2034368248
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
+using System.Collections;
 
 public class GameManagerScript : MonoBehaviour
 {
@@ -35,7 +36,7 @@ public class GameManagerScript : MonoBehaviour
 
     private bool wasTrainingRunning;
     private bool wasTrialRunning;
-    private float timeRemaining = 120f; // 2 minutes in seconds
+    public float timeRemaining = 120f; // 2 minutes in seconds
     private bool timerIsRunning = false;
     private bool timerHasStarted = false;
     
@@ -163,6 +164,12 @@ public class GameManagerScript : MonoBehaviour
         PlayerPrefs.SetString("SelectedHat", Hat);
         eyesAnim.SetTrigger("Close");
         bciController.InterruptTrial();
+        StartCoroutine(waitToLoad());   
+    }
+
+    IEnumerator waitToLoad()
+    {
+        yield return new WaitForSeconds(2f); // Wait for 2 seconds before loading the next scene
         SceneManager.LoadScene("Runway");
     }
 

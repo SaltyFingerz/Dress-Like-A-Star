@@ -14,6 +14,7 @@ public class RunwayManagerScript : MonoBehaviour
     [SerializeField] private ParticleSystem silverPS;
     [SerializeField] private GameObject goldLight;
     [SerializeField] private GameObject silverLight;
+    [SerializeField] private Animator eyeLids;
 
     public GameObject PrincessDress;
     public GameObject RedDress;
@@ -31,6 +32,7 @@ public class RunwayManagerScript : MonoBehaviour
 
     private void Awake()
     {
+        eyeLids.SetBool("Runway", true);
         if(PlayerPrefs.GetString("SelectedClothes") == "PrincessDress")
         {
             PrincessDress.SetActive(true);
@@ -120,7 +122,7 @@ public class RunwayManagerScript : MonoBehaviour
     {
        PlayDrumRoll();
         yield return new WaitForSeconds(2);
-        if(trophy == 1)
+        if(trophy == 2)
         {
             goldTrophyAnim.SetTrigger("Win");
             goldPS.Play();
