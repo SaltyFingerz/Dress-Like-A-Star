@@ -20,6 +20,8 @@ public class GameManagerScript : MonoBehaviour
     [SerializeField] private TMP_Text clockText;
     [SerializeField] private Animator eyesAnim;
     [SerializeField] private CountdownScript countdownScript;
+    [SerializeField] private GameObject goldTrophy;
+    [SerializeField] private GameObject silverTrophy;
 
     private string Clothes = "base";
     private string Hat = "base";
@@ -44,12 +46,24 @@ public class GameManagerScript : MonoBehaviour
     {
         clothesAnimator = clothesChest.GetComponent<Animator>();
         hatsAnimator = hatsChest.GetComponent<Animator>();
+       PlayerPrefs.SetString("SelectedClothes", "base");
+         PlayerPrefs.SetString("SelectedHat", "base");
+
     }
 
     private void Start()
     {
         // Initialize clock display but don't start timer yet
         UpdateClockDisplay();
+        if(PlayerPrefs.GetInt("Gold") == 1)
+        {
+            goldTrophy.SetActive(true);
+        }
+        if(PlayerPrefs.GetInt("Silver") == 1)
+        {
+            silverTrophy.SetActive(true);
+        }
+
     }
 
     private void Update()

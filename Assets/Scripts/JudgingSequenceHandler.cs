@@ -5,20 +5,26 @@ public class JudgingSequenceHandler : MonoBehaviour
 {
     public Animator nextJudgeAnim;
     public GameObject runwayManager;
+    private RunwayManagerScript runwayManagerScript;
 
+    private void Start()
+    {
+        runwayManagerScript = runwayManager.GetComponent<RunwayManagerScript>();
+    }
 
     public IEnumerator triggerScore()
     { 
-        runwayManager.GetComponent<RunwayManagerScript>().PlayDrumRoll();
+        runwayManagerScript.PlayDrumRoll();
         yield return new WaitForSeconds(2f);
         nextJudgeAnim.SetTrigger("Score");
         yield return new WaitForSeconds(1f);
-        runwayManager.GetComponent<RunwayManagerScript>().PlayApplause();
+        runwayManagerScript.PlayApplause();
     }
 
     public IEnumerator triggerTrophy()
     {
-        yield return new WaitForSeconds(2);
-        print("trophy selection"); 
+        yield return new WaitForSeconds(1f);
+        StartCoroutine(runwayManagerScript.TrophySequence());
     }
+
 }

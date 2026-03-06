@@ -1,15 +1,65 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
+using UnityEngine.SceneManagement;
 public class RunwayManagerScript : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI score1;
     [SerializeField] private TextMeshProUGUI score2;
     [SerializeField] private TextMeshProUGUI score3;
 
+    [SerializeField] private Animator goldTrophyAnim;
+    [SerializeField] private Animator silverTrophyAnim;
+    [SerializeField] private ParticleSystem goldPS;
+    [SerializeField] private ParticleSystem silverPS;
+    [SerializeField] private GameObject goldLight;
+    [SerializeField] private GameObject silverLight;
+
+    public GameObject PrincessDress;
+    public GameObject RedDress;
+    public GameObject Tuxedo;
+    public GameObject TopHat;
+    public GameObject Crown;
+    public GameObject WitchHat;
+
     private AudioSource audioSource;
     public AudioClip drumRoll;
     public AudioClip applause;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public AudioClip chimes;
+    private int trophy = 0; //0 is no tropy, 1 is for silver, 2 for gold. 
+                            // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    private void Awake()
+    {
+        if(PlayerPrefs.GetString("SelectedClothes") == "PrincessDress")
+        {
+            PrincessDress.SetActive(true);
+        }
+        else if(PlayerPrefs.GetString("SelectedClothes") == "Tuxedo")
+        {
+            Tuxedo.SetActive(true);
+        }
+        else if(PlayerPrefs.GetString("SelectedClothes") == "RedDress")
+        {
+            RedDress.SetActive(true);
+        }
+        
+         if(PlayerPrefs.GetString("SelectedHat") == "Crown")
+        {
+            Crown.SetActive(true);
+        }
+        else if(PlayerPrefs.GetString("SelectedHat") == "TopHat")
+        {
+            TopHat.SetActive(true);
+        }
+         else if (PlayerPrefs.GetString("SelectedHat") == "WitchHat")
+        {
+            WitchHat.SetActive(true);
+        }
+
+
+    }
+
     void Start()
     {
         audioSource = GetComponent<AudioSource>();
@@ -21,31 +71,37 @@ public class RunwayManagerScript : MonoBehaviour
         {
             score1.text = "10";
             score3.text = "10";
+            trophy = 2; // Gold trophy
         }
         else if(PlayerPrefs.GetString("SelectedClothes") == "Tuxedo" && PlayerPrefs.GetString("SelectedHat") != "TopHat")
         {
             score1.text = "9";
             score3.text = "8";
+            trophy = 1; // Silver trophy
         }
         else if(PlayerPrefs.GetString("SelectedClothes") == "PrincessDress" && PlayerPrefs.GetString("SelectedHat") == "Crown")
         {
             score1.text = "10";
             score3.text = "10";
+            trophy = 2; // Gold trophy
         }
         else if(PlayerPrefs.GetString("SelectedClothes") == "PrincessDress" && PlayerPrefs.GetString("SelectedHat") != "Crown")
         {
             score1.text = "9";
             score3.text = "9";
+            trophy = 1; // Silver trophy
         }
         else if(PlayerPrefs.GetString("SelectedClothes") == "RedDress" && PlayerPrefs.GetString("SelectedHat") == "base")
         {
             score1.text = "10";
             score3.text = "10";
+            trophy = 2; // Gold trophy
         }
         else 
         {
             score1.text = "9";
             score3.text = "9";
+            trophy = 1; // Silver trophy
         }
        
 
@@ -57,8 +113,38 @@ public class RunwayManagerScript : MonoBehaviour
     }
     public void PlayApplause()
     {
-               audioSource.PlayOneShot(applause);
+         audioSource.PlayOneShot(applause);
     }
 
+    public IEnumerator TrophySequence()
+    {
+       PlayDrumRoll();
+        yield return new WaitForSeconds(2);
+        if(trophy == 1)
+        {
+            goldTrophyAnim.SetTrigger("Win");
+            goldPS.Play();
+            goldLight.SetActive(true);
+            PlayerPrefs.SetInt("Gold", 1);// Save the trophy type for the next scene
+            audioSource.PlayOneShot(chimes);
+            yield return new WaitForSeconds(0.76f);
+            PlayApplause();
+            yield return new WaitForSeconds(2f);
+            SceneManager.LoadScene("Treehouse");
+
+        }
+        else
+        {
+            silverTrophyAnim.SetTrigger("Win");
+            silverPS.Play();
+            silverLight.SetActive(true);
+            PlayerPrefs.SetInt("Silver", 1); // Save the trophy type for the next scene
+            audioSource.PlayOneShot(chimes);
+            yield return new WaitForSeconds(0.76f);
+            PlayApplause();
+            yield return new WaitForSeconds(2f);
+            SceneManager.LoadScene("Treehouse");
+        }
+    }
 
 }
