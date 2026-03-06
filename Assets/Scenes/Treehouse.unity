@@ -497,6 +497,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -6874584590210671055, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
   m_PrefabInstance: {fileID: 1403638036}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &166588133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 166588135}
+  - component: {fileID: 166588134}
+  m_Layer: 0
+  m_Name: SSVEPDisplaySetup
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &166588134
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 166588133}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb7b1106ab0bda04ba1c2e4e907d9dcd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  desiredRefreshRate: 72
+--- !u!4 &166588135
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 166588133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.30425, y: 0.76112, z: 3.09}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &174277358
 GameObject:
   m_ObjectHideFlags: 0
@@ -23379,7 +23424,8 @@ MonoBehaviour:
   - {fileID: 1531327446}
   - {fileID: 274897376}
   - {fileID: 1249652613}
-  InterTrialDelay: 5
+  InterTrialDelay: 3
+  _selector: {fileID: 2134805279}
 --- !u!4 &1620899683 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2563496969622287784, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
@@ -26144,7 +26190,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThresholdStimulusPresenterCollectionSelector
   _target: {fileID: 2134805276}
   _trialBehaviour: {fileID: 1620406091}
-  confidenceThreshold: 0.537
+  confidenceThreshold: 0.45
   confirmationsRequired: 1
 --- !u!1001 &2146182669
 PrefabInstance:
@@ -26918,3 +26964,4 @@ SceneRoots:
   - {fileID: 1270703355}
   - {fileID: 1590133828}
   - {fileID: 1022589161}
+  - {fileID: 166588135}
