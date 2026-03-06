@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: f36e907f4fa1f934da7fea7084b3e72c
+guid: 24d3a7a879e3e8b48beb2e9c9f8937f3
 AudioImporter:
   externalObjects: {}
   serializedVersion: 8
@@ -21,10 +21,3 @@ AudioImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 336036
-  packageName: FREE Fun House Beats (13 Free Tracks)
-  packageVersion: 1.0
-  assetPath: Assets/FREE Fun House Music (13 Free Tracks)/Broken House (juanjo_sound).wav
-  uploadId: 795148
