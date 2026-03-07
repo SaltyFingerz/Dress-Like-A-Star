@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class VRSphericalBillboard : MonoBehaviour
 {
+    //scripts attached to stimulus presenter game objects in the Treehouse scene, makes them always face the player.
     [SerializeField] private Transform centerEye;
 
     void LateUpdate()

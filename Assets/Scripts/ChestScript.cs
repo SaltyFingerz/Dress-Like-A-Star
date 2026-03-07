@@ -2,7 +2,8 @@ using System.Collections;
 using UnityEngine;
 
 public class ChestScript : MonoBehaviour
-{
+{//this script is applied to both chests in the Treehouse scene.
+ //It is used to control the opening and closing of the chests, as well as the selection of items within the chests.
     public ParticleSystem stars;
     public GameManagerScript gameManager;
     public GameObject light;
@@ -81,7 +82,7 @@ public class ChestScript : MonoBehaviour
         gameManager.SetGameState(0); //set stimulus presenters to category selection 
     }
 
-    public void PrincessDressSelected()
+    public void PrincessDressSelected() //animation event
     {
         PrincessDressPreview.SetActive(false);
         RedDressPreview.SetActive(true);
@@ -94,7 +95,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }
 
-    public void TuxedoSelected()
+    public void TuxedoSelected() //animation event
     {
         TuxedoPreview.SetActive(false);
         PrincessDressPreview.SetActive(true);
@@ -107,7 +108,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }
 
-    public void RedDressSelected()
+    public void RedDressSelected() //animation event
     {
         RedDressPreview.SetActive(false);
         PrincessDressPreview.SetActive(true);
@@ -120,7 +121,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }
 
-    public void WitchHatSelected()
+    public void WitchHatSelected() //animation event
     {
         WitchHatPreview.SetActive(false);
         CrownPreview.SetActive(true);
@@ -133,7 +134,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }
 
-    public void CrownSelected()
+    public void CrownSelected() //animation event
     {
         CrownPreview.SetActive(false);
         WitchHatPreview.SetActive(true);
@@ -146,7 +147,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }
 
-    public void TopHatSelected()
+    public void TopHatSelected() //animation event
     {
         TopHatPreview.SetActive(false);
         WitchHatPreview.SetActive(true);
@@ -159,7 +160,7 @@ public class ChestScript : MonoBehaviour
         audioSource.PlayOneShot(popSFX);
     }   
 
-    public IEnumerator SelectionSFX() //called at start of selection animations 
+    public IEnumerator SelectionSFX() //called at start of selection animations (animation event)
     {     
         audioSource.PlayOneShot(whoosh1);
         yield return null;

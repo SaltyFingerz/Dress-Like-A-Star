@@ -6,6 +6,9 @@ using UnityEngine;
 [RequireComponent(typeof(StimulusPresenterCollection))]
 public class ThresholdStimulusPresenterCollectionSelector : SelectionBehaviour
 {
+    //applied to the StimulusPresenterCollection game object in the Treehouse scene.
+    //Selects the corresponding stimulus if the confidence is above a certain threshold for a certain number of consecutive predictions.
+    //It also prevents multiple selections within the same trial.
     [SerializeField]
     private StimulusPresenterCollection _target;
 

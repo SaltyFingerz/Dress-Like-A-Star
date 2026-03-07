@@ -1,7 +1,7 @@
 using UnityEngine;
 
 public class CrowdFigureScript : MonoBehaviour
-{
+{//script used to automatically assign a random crowd character sprite to the SilhouetteFigure prefabs in the Runway scene. 
     [SerializeField] private Transform centerEye;
     [SerializeField] private Sprite[] figures;
     [SerializeField] private float targetHeight = 1f; // Target height for all figures
@@ -16,7 +16,7 @@ public class CrowdFigureScript : MonoBehaviour
         NormalizeHeight();
     }
 
-    private void NormalizeHeight()
+    private void NormalizeHeight() //ensure all sprites have same height regardless of image size.
     {
         if (spriteRenderer.sprite == null) return;
         
@@ -30,7 +30,7 @@ public class CrowdFigureScript : MonoBehaviour
         transform.localScale = new Vector3(scaleFactor, scaleFactor, scaleFactor);
     }
 
-    void Update()
+    void Update() //billboard effect here
     {
         if (!centerEye) return;
 

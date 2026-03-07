@@ -341,7 +341,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1477914291}
     m_Modifications:
     - target: {fileID: 2687836048118951762, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Layer
@@ -401,15 +401,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.1389999
+      value: -4.65793
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.617
+      value: 1.087
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 2.888
+      value: -2.94975
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalRotation.w
@@ -441,7 +441,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6544418789147089313, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Name
-      value: Ivy Vine (11)
+      value: Ivy Vine on Mirror Right
       objectReference: {fileID: 0}
     - target: {fileID: 6544418789147089313, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Layer
@@ -467,6 +467,11 @@ PrefabInstance:
       addedObject: {fileID: 701098300}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
+--- !u!4 &114894703 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
+  m_PrefabInstance: {fileID: 114894702}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &114894704 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3481888809544109558, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
@@ -497,51 +502,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -6874584590210671055, guid: bfdec98fa8d1a204084e2bf04baee13d, type: 3}
   m_PrefabInstance: {fileID: 1403638036}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &166588133
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 166588135}
-  - component: {fileID: 166588134}
-  m_Layer: 0
-  m_Name: SSVEPDisplaySetup
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &166588134
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 166588133}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: cb7b1106ab0bda04ba1c2e4e907d9dcd, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  desiredRefreshRate: 72
---- !u!4 &166588135
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 166588133}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.30425, y: 0.76112, z: 3.09}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &174277358
 GameObject:
   m_ObjectHideFlags: 0
@@ -886,7 +846,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _colourFlashBehaviour: {fileID: 274897375}
-  FramesOn: 3
+  FramesOn: 2
   FramesOff: 3
   OnSelected:
     m_PersistentCalls:
@@ -7597,7 +7557,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 1477914291}
     m_Modifications:
     - target: {fileID: 2687836048118951762, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Layer
@@ -7657,15 +7617,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.1009998
+      value: -6.8979297
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.53699994
+      value: 1.007
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.109
+      value: -2.72875
       objectReference: {fileID: 0}
     - target: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_LocalRotation.w
@@ -7697,7 +7657,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6544418789147089313, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Name
-      value: Ivy Vine (10)
+      value: Ivy Vine on Mirror Left
       objectReference: {fileID: 0}
     - target: {fileID: 6544418789147089313, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
       propertyPath: m_Layer
@@ -7723,6 +7683,11 @@ PrefabInstance:
       addedObject: {fileID: 1643753656}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
+--- !u!4 &564019084 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5857765597516569415, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
+  m_PrefabInstance: {fileID: 564019083}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &564019085 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3481888809544109558, guid: 288645615d2c6e242b33c8435d742a01, type: 3}
@@ -16563,8 +16528,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _colourFlashBehaviour: {fileID: 1249652612}
-  FramesOn: 2
-  FramesOff: 3
+  FramesOn: 4
+  FramesOff: 4
   OnSelected:
     m_PersistentCalls:
       m_Calls:
@@ -17418,6 +17383,8 @@ Transform:
   - {fileID: 434196018}
   - {fileID: 1912944957}
   - {fileID: 2033562439}
+  - {fileID: 564019084}
+  - {fileID: 114894703}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1478971550
@@ -18077,8 +18044,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _colourFlashBehaviour: {fileID: 1531327445}
-  FramesOn: 4
-  FramesOff: 4
+  FramesOn: 3
+  FramesOff: 3
   OnSelected:
     m_PersistentCalls:
       m_Calls:
@@ -26235,7 +26202,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ThresholdStimulusPresenterCollectionSelector
   _target: {fileID: 2134805276}
   _trialBehaviour: {fileID: 1620406091}
-  confidenceThreshold: 0.22
+  confidenceThreshold: 0.5
   confirmationsRequired: 2
 --- !u!1001 &2146182669
 PrefabInstance:
@@ -26988,8 +26955,6 @@ SceneRoots:
   - {fileID: 1040577859}
   - {fileID: 825524524}
   - {fileID: 1477914291}
-  - {fileID: 564019083}
-  - {fileID: 114894702}
   - {fileID: 530677143}
   - {fileID: 1604461746}
   - {fileID: 527559463}
@@ -27009,5 +26974,4 @@ SceneRoots:
   - {fileID: 1270703355}
   - {fileID: 1590133828}
   - {fileID: 1022589161}
-  - {fileID: 166588135}
   - {fileID: 1619722433}

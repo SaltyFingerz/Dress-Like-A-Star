@@ -3,7 +3,7 @@ using TMPro;
 using System.Collections;
 using UnityEngine.SceneManagement;
 public class RunwayManagerScript : MonoBehaviour
-{
+{//applied to the RunwayManager game object in the runway scene.
     [SerializeField] private TextMeshProUGUI score1;
     [SerializeField] private TextMeshProUGUI score2;
     [SerializeField] private TextMeshProUGUI score3;
@@ -32,8 +32,12 @@ public class RunwayManagerScript : MonoBehaviour
 
     private void Awake()
     {
+        //open the eyelids at the start of the scene.
+        //This gives time for the sparkly shader to adjust, as well as being a transition across scenes.
         eyeLids.SetBool("Runway", true);
-        if(PlayerPrefs.GetString("SelectedClothes") == "PrincessDress")
+
+        //Load the outfit the player chose in the Treehouse scene.
+        if (PlayerPrefs.GetString("SelectedClothes") == "PrincessDress")
         {
             PrincessDress.SetActive(true);
         }
@@ -109,16 +113,16 @@ public class RunwayManagerScript : MonoBehaviour
 
     }
 
-    public void PlayDrumRoll() 
+    public void PlayDrumRoll() //called by JudgingSequenceHandler during score and trophy reveals.
     {
         audioSource.PlayOneShot(drumRoll);
     }
-    public void PlayApplause()
+    public void PlayApplause() //called by JudgingSequenceHandler during score and trophy reveals.
     {
          audioSource.PlayOneShot(applause);
     }
 
-    public IEnumerator TrophySequence()
+    public IEnumerator TrophySequence() //called by JudgingSequenceHandler. Awards the trophy based on the player's outfit rating.
     {
        PlayDrumRoll();
         yield return new WaitForSeconds(2);
@@ -151,7 +155,7 @@ public class RunwayManagerScript : MonoBehaviour
 
     }
 
-    public IEnumerator ReturnToTreehouse()
+    public IEnumerator ReturnToTreehouse() //animation event from trophy animation.
     {
         eyeLids.SetTrigger("Close");
         yield return new WaitForSeconds(1.5f);

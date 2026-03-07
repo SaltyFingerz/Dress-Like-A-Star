@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class MirrorMovement : MonoBehaviour
 {
+    //this script was an experiment to make the mirror in the runway scene move in a way that mimics the player's movement, but in a way that is consistent with the mirror's perspective.
+    //It was ultimately not used in the final version of the game, but it was a fun experiment to try out.
     public Transform player;
     public Transform mirror;
    

@@ -3,7 +3,8 @@ using System.IO;
 using System;
 
 public class CapturePhoto : MonoBehaviour
-{
+{//this script is for capturing a photo of the player on the runway and saving it to the desktop.
+ //Applied to the PhotoCamera game object in the Runway Scene
     public Camera captureCamera;
     public int width = 1920;
     public int height = 1080;

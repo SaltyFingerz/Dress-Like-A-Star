@@ -3,8 +3,11 @@ using UnityEngine.SceneManagement;
 using TMPro;
 using System.Collections;
 
-public class GameManagerScript : MonoBehaviour
+public class GameManagerScript : MonoBehaviour 
 {
+    //applied to GameManager object in Treehouse scene.
+    //This script controls the game state of the Treehouse scene, as well as the timer for the training phase and the selection of clothes and hats.
+    //It also handles the transition to the Runway scene after training is complete.
     public enum GameState 
     { categorySelection, itemSelection, training }
     [SerializeField] private GameState gameState = 0;
@@ -56,11 +59,11 @@ public class GameManagerScript : MonoBehaviour
     {
         // Initialize clock display but don't start timer yet
         UpdateClockDisplay();
-        if(PlayerPrefs.GetInt("Gold") == 1)
+        if(PlayerPrefs.GetInt("Gold") == 1) //check if player has won gold trophy (in Runway scene) and if so, display it in the Treehouse
         {
             goldTrophy.SetActive(true);
         }
-        if(PlayerPrefs.GetInt("Silver") == 1)
+        if(PlayerPrefs.GetInt("Silver") == 1) //display silver trophy if it has been won in the Runway scene.
         {
             silverTrophy.SetActive(true);
         }
@@ -87,7 +90,7 @@ public class GameManagerScript : MonoBehaviour
         // Trial just started AND training is not running (actual gameplay begins)
         if (isTrialRunning && !wasTrialRunning && !isTrainingRunning && !timerHasStarted)
         {
-            timerIsRunning = true;
+            timerIsRunning = true; //start timer when trial starts, not during training. Player has 'timeRemaining' to complete their outfit.
             timerHasStarted = true;
         }
 
@@ -113,7 +116,7 @@ public class GameManagerScript : MonoBehaviour
         }
     }
 
-    private void PlayCountdownSounds()
+    private void PlayCountdownSounds() //play countdown sounds in the last 5 seconds
     {
         if (countdownScript == null)
             return;
@@ -160,7 +163,7 @@ public class GameManagerScript : MonoBehaviour
 
     private void TimeUp()
     {
-        PlayerPrefs.SetString("SelectedClothes", Clothes);
+        PlayerPrefs.SetString("SelectedClothes", Clothes); //save the currently worn outfit so it can be loaded in the next scene.
         PlayerPrefs.SetString("SelectedHat", Hat);
         eyesAnim.SetTrigger("Close");
         bciController.InterruptTrial();
@@ -169,7 +172,7 @@ public class GameManagerScript : MonoBehaviour
 
     IEnumerator waitToLoad()
     {
-        yield return new WaitForSeconds(2f); // Wait for 2 seconds before loading the next scene
+        yield return new WaitForSeconds(2f); // Wait for 2 seconds before loading the next scene for eyelids closing to be seen
         SceneManager.LoadScene("Runway");
     }
 
@@ -198,7 +201,9 @@ public class GameManagerScript : MonoBehaviour
                 break;
         }
     }
-
+    //the following option selection functions are called by each stimulus presenter.
+    //They trigger the appropriate animations of the chests depending on the current game state and which chest is open.
+    //They also set the currently selected clothes
     public void Option1Selection()
     {
         switch (gameState)
@@ -290,5 +295,4 @@ public class GameManagerScript : MonoBehaviour
     }
 
 
-    //set game state to item selection, when all clothes have appeared.. after a pause for 3 seconds before starting trial... or state can be before, but there should be a puase.
 }

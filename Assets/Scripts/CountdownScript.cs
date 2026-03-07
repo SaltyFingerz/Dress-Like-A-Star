@@ -1,7 +1,8 @@
 using UnityEngine;
 
 public class CountdownScript : MonoBehaviour
-{
+{//Applied to the ClockSetup object in the Treehouse scene.
+    //Controls audio from clock.
     public AudioClip tickSound;
     public AudioClip tockSound;
     private AudioSource audioSource;

@@ -40,7 +40,7 @@ public class MySSVEPTrialBehaviour : SSVEPTrialBehaviour
         }
     }
 
-    public void OnSelectionMade()
+    public void OnSelectionMade() //detect when a selection is made, called by ThresholdStimulusPresenterCollectionSelector, to stop receiving predictions until next trial.
     {
         selectionMade = true;
     }
