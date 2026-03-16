@@ -103,7 +103,7 @@ public class RunwayManagerScript : MonoBehaviour
             score3.text = "10";
             trophy = 2; // Gold trophy
         }
-        else 
+        else if(PlayerPrefs.GetString("SelectedClothes") == "RedDress" && PlayerPrefs.GetString("SelectedHat") != "base")
         {
             score1.text = "9";
             score3.text = "9";
